@@ -1,0 +1,34 @@
+undefined
+undefined
+Imprimio
+Bajo el archivo
+Por Imprimir
+stdout: 
+stderr: Traceback (most recent call last):
+  File "printPython.py", line 14, in <module>
+    currentprinter = win32print.GetDefaultPrinter()
+RuntimeError: The default printer was not found.
+
+exec error: Error: Command failed: python printPython.py
+Traceback (most recent call last):
+  File "printPython.py", line 14, in <module>
+    currentprinter = win32print.GetDefaultPrinter()
+RuntimeError: The default printer was not found.
+
+undefined
+undefined
+Imprimio
+Bajo el archivo
+Por Imprimir
+stdout: 
+stderr: Traceback (most recent call last):
+  File "printPython.py", line 14, in <module>
+    currentprinter = win32print.GetDefaultPrinter()
+RuntimeError: The default printer was not found.
+
+exec error: Error: Command failed: python printPython.py
+Traceback (most recent call last):
+  File "printPython.py", line 14, in <module>
+    currentprinter = win32print.GetDefaultPrinter()
+RuntimeError: The default printer was not found.
+

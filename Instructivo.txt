@@ -1,0 +1,17 @@
+CONFIGURACION DE AUTOCONSULTA.
+
+A continuacion se indica los pasos a seguir para configurar las impresiones en los autoconsultas.
+
+1- Instalar el programa python-3.7.0-amd64. (Se debe tildar la opcion que se agreguen las rutas al PATH).
+2- Instalar el programa node-v14.16.1-x86.
+3- Instalar programa Git-2.31.1-64-bit.
+4- Dentro de la carpeta GS y GH se encuentran dos programas comprimidos. Los mismos deben ser descomprimidos en la siguiente
+ubicacion C:\Program Files (x86)\  (En caso de cambiar la ubicacion se debe modificar el archivo printPython ya que contiene variables
+con la ubicacion de esas carpetas.
+5- Copiamos la carpeta Impresion y la pegamos en C:\.
+6- Abrimos el Power Shell de windows para ejecutar el siguiente comando sin las 
+comillas "npm install express download-pdf http fs-extra node-windows qckwinsvc child_process"
+7- Continuar con los siguientes comando "python -m pip install --upgrade pip"
+"python get-pip.py to install pip"
+"pip install pywin32"
+8- Una vez completados estos pasos deberia estar funcionando e imprimiendo el autoconsulta.

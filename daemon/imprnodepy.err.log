@@ -1,0 +1,30 @@
+_http_outgoing.js:491
+    throw new Error('Can\'t set headers after they are sent.');
+    ^
+
+Error: Can't set headers after they are sent.
+    at validateHeader (_http_outgoing.js:491:11)
+    at ServerResponse.setHeader (_http_outgoing.js:498:3)
+    at ServerResponse.header (C:\impresion\node_modules\express\lib\response.js:767:10)
+    at ServerResponse.contentType (C:\impresion\node_modules\express\lib\response.js:595:15)
+    at ServerResponse.send (C:\impresion\node_modules\express\lib\response.js:145:14)
+    at C:\impresion\App2.js:52:9
+    at ChildProcess.exithandler (child_process.js:282:5)
+    at emitTwo (events.js:126:13)
+    at ChildProcess.emit (events.js:214:7)
+    at maybeClose (internal/child_process.js:925:16)
+_http_outgoing.js:491
+    throw new Error('Can\'t set headers after they are sent.');
+    ^
+
+Error: Can't set headers after they are sent.
+    at validateHeader (_http_outgoing.js:491:11)
+    at ServerResponse.setHeader (_http_outgoing.js:498:3)
+    at ServerResponse.header (C:\impresion\node_modules\express\lib\response.js:767:10)
+    at ServerResponse.send (C:\impresion\node_modules\express\lib\response.js:170:12)
+    at C:\impresion\App2.js:52:9
+    at ChildProcess.exithandler (child_process.js:282:5)
+    at emitTwo (events.js:126:13)
+    at ChildProcess.emit (events.js:214:7)
+    at maybeClose (internal/child_process.js:925:16)
+    at Process.ChildProcess._handle.onexit (internal/child_process.js:209:5)
